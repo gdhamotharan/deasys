@@ -1,0 +1,5 @@
+version=0.2.0-beta.4
+commit=b19df87
+built=2026-12-09
+exe-sha256=79AF39698EDCCF496788BE019B59046EC34B170FFC623F6E89AA4946D3174049
+prerequisite=PostgreSQL 13 or later (16 recommended), provided by the operator
